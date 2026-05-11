@@ -29,4 +29,3 @@ int main(void)
 
     return memcmp(plaintext, dec, sizeof(uint16_t) * n);
 }
-
